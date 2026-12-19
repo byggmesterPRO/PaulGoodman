@@ -20,6 +20,7 @@
 [![SLSA provenance](.github/assets/badges/slsa.svg)](https://github.com/ryanduguid/PaulGoodman/attestations)
 [![VirusTotal](.github/assets/badges/virustotal.svg)](https://github.com/ryanduguid/PaulGoodman/releases/latest)
 [![audit](https://img.shields.io/github/actions/workflow/status/ryanduguid/PaulGoodman/audit.yml?branch=main&label=audit&labelColor=000000&style=flat)](https://github.com/ryanduguid/PaulGoodman/actions/workflows/audit.yml)
+[![Listed on Rustyard](https://rustyard.store/badge.svg)](https://rustyard.store/apps/paulgoodman/)
 [![dependency status](https://deps.rs/repo/github/ryanduguid/PaulGoodman/status.svg)](https://deps.rs/repo/github/ryanduguid/PaulGoodman)<br>
 [![code release](https://img.shields.io/github/v/release/ryanduguid/PaulGoodman?filter=v*&label=code%20release&color=66023C&labelColor=000000&style=flat)](https://github.com/ryanduguid/PaulGoodman/releases)
 [![corpus snapshot](https://img.shields.io/github/v/release/ryanduguid/PaulGoodman?filter=corpus-*&label=corpus%20snapshot&color=66023C&labelColor=000000&style=flat)](https://github.com/ryanduguid/PaulGoodman/releases?q=corpus&expanded=true)
